@@ -1,0 +1,76 @@
+/* .authentication-background {
+    position: fixed;
+    inset: 0;
+    background: #F9FAFB;
+    overflow: hidden;
+    z-index: -1; */
+/* } */
+
+/* .floating-arrow {
+  position: fixed;
+  top: 100px;          /* adjust up/down */
+  /* right: 250px;        /* adjust left/right */
+  /* font-size: 45px;     /* thicker + bigger */
+  /* color: #49DFB0;
+  cursor: pointer; */ */ */ */
+
+  /* Tilt slightly upward */
+  /* transform: rotate(-10deg);
+
+  /* Softer glow */
+  /* text-shadow: 0 0 4px #49DFB0 ,
+               0 0 8px #49DFB0 ; */ */
+
+  /* Bounce + soft glow */
+  /* animation: arrowBounce 1.3s infinite ease-in-out,
+             arrowGlow 2s infinite ease-in-out;
+} */
+
+/* Bounce (keeps the tilt) */
+/* .floating-arrow {
+  transform: rotate(-15deg);
+} */
+
+/* @keyframes arrowBounce {
+  0%   { transform: translateY(0) rotate(-15deg); }
+  60%  { transform: translateY(-8px) rotate(-15deg); }
+  100% { transform: translateY(0) rotate(-15deg); }
+} */
+
+.authentication-background {
+    position: fixed;
+    inset: 0;
+    background: #F9FAFB;
+    overflow: hidden;
+    z-index: -1;
+}
+
+/* Floating arrow */
+.floating-arrow {
+    position: fixed;
+    top: 100px;
+    right: 250px;
+    font-size: 45px;
+    color: #49DFB0;
+    cursor: pointer;
+    text-shadow: 0 0 4px #49DFB0, 0 0 8px #49DFB0;
+
+    /* Tilt */
+    transform: rotate(-15deg);
+
+    /* Animation */
+    animation: arrowBounce 1.3s infinite ease-in-out,
+               arrowGlow 2s infinite ease-in-out;
+}
+
+@keyframes arrowBounce {
+    0%   { transform: translateY(0) rotate(-15deg); }
+    60%  { transform: translateY(-8px) rotate(-15deg); }
+    100% { transform: translateY(0) rotate(-15deg); }
+}
+
+@keyframes arrowGlow {
+    0%   { text-shadow: 0 0 4px #49DFB0; }
+    50%  { text-shadow: 0 0 12px #49DFB0; }
+    100% { text-shadow: 0 0 4px #49DFB0; }
+}

@@ -1,0 +1,118 @@
+/* .input-group {
+    margin-bottom: 18px;
+} */
+
+/* .input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+    display: block;
+} */
+
+/* Input
+.input {display: flex;
+    gap: 7px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    padding: 12px;
+} */
+
+/* .input input {
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    outline: none;
+} */
+
+/* .button-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+} */
+
+/* .help {
+    flex: 1;
+    margin-right: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+    background: white;
+} */
+
+/* .next {
+    flex: 1;
+    margin-left: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #FACC15;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+} */
+ 
+/* --- Overall Container --- */
+.login-container {
+  width: 350px;
+  margin: 40px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* --- Title --- */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* --- Input Group --- */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* --- Buttons --- */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.help-btn {
+  border: none;
+  background: transparent;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.next-btn {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.next-btn:hover {
+  background: #333;
+}
